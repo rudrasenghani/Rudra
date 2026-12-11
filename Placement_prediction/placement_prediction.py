@@ -10,7 +10,7 @@ Original file is located at
 import numpy as np
 import pandas as pd
 
-df = pd.read_csv('/content/placement.csv')
+df = pd.read_csv('D:\csv files\placement.csv')
 
 df
 
